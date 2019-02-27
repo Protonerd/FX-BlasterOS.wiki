@@ -1,5 +1,5 @@
-=About=
-FX-SaberOS (FXSOS) is a software package designed for custom made props inspired by the lightsabers popularized in the Star Wars franchise.  It designed to be used with Arduino compatible boards, specifically for ATmega328 based boards although it can adapted for other chips.  The most popular boards for use with FX-SaberOS are the DIYino Prime and Stardust, both of them prop boards made specifically for building props and designed to be used with FX-SaberOS, and the Arduino Nano. 
+# About
+FX-BlasterOS is a software package designed for custom made props inspired by the blasters/laser weapons in the Star Wars franchise.  It designed to be used with Arduino compatible boards, specifically for ATmega328 based boards although it can be adapted for other chips.  The most popular boards for use with FX-BlasterOS are the DIYino Stardust V2 boards, made specifically for building props and designed to be used with FX-BlasterOS.. 
 
 =[[Features]]=
 FX-BlasterOS features:
